@@ -14,6 +14,7 @@ bottom
 btop
 byobu
 chromium
+clamtk
 dconf
 dolphin-emu
 eden
@@ -51,6 +52,8 @@ retroarch
 screengrab
 spotdl
 strawberry
+welcome-first-run-done
+welcome.conf
 QtProject.conf
 lxqt-mimeapps.list
 mimeapps.list

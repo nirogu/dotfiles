@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <!--
-  This file contains all supported Labwc v0.20.1 config elements & attributes with mostly
+  This file contains all supported Labwc v0.20.3 config elements & attributes with mostly
   default values. Some LXQt specific settings have been added. You may have a
   updated version in /usr/share/docs/labwc/rc.xml.all
 
@@ -72,19 +72,7 @@
     </font>
   </theme>
   <windowSwitcher preview="yes" outlines="yes" unshade="yes">
-    <osd show="yes" style="classic" output="all" thumbnailLabelFormat="%T" />
-    <fields>
-      <field content="icon" width="5%"/>
-      <field content="desktop_entry_name" width="30%"/>
-      <field content="title" width="65%"/>
-      <!--
-        Just as for window-rules, you can use 'identifier' or
-        'trimmed_identifier' to show the app_id for native wayland clients or
-        WM_CLASS for XWayland clients.
-
-        <field content="trimmed_identifier" width="65%" />
-      -->
-    </fields>
+    <osd show="yes" style="thumbnail" output="all" thumbnailLabelFormat="%T" />
   </windowSwitcher>
   <!--
     Many other kinds of content are supported in the window switcher like below.
@@ -155,6 +143,8 @@
     <cornerRange>50</cornerRange>
     <overlay enabled="yes">
       <delay inner="500" outer="500"/>
+      <!-- Specify whether to draw the snap overlay above or below the window being dragged -->
+      <placement>below</placement>
     </overlay>
     <topMaximize>yes</topMaximize>
     <notifyClient>always</notifyClient>
@@ -229,8 +219,8 @@
     The following keybind modifiers are supported:
       W - window/super/logo
       A - alt
-      C - ctrl
       S - shift
+      C - ctrl
 
     Use <keyboard><default /> to load all the default keybinds (those listed
     below). If the default keybinds are largely what you want, a sensible
@@ -286,9 +276,9 @@
       <action name="Execute" command="lxqt-leave"/>
     </keybind>
     <!-- For qterminal dropdown -->
-    <keybind key="F12">
-      <action name="Execute" command="qterminal -d"/>
-    </keybind>
+    <!-- <keybind key="F12"> -->
+      <!-- <action name="Execute" command="qterminal -d"/> -->
+    <!-- </keybind> -->
     <!-- Powerbuttons-->
     <keybind key="XF86PowerOff">
       <action name="Execute">
@@ -352,6 +342,26 @@
     </keybind>
     <keybind key="XF86_MonBrightnessDown">
       <action name="Execute" command="lxqt-config-brightness -d"/>
+    </keybind>
+    <keybind key="XF86Display">
+      <action name="Execute">
+        <command>wdisplays</command>
+      </action>
+    </keybind>
+    <keybind key="XF86Mail">
+      <action name="Execute" command="thunderbird" />
+    </keybind>
+    <keybind key="XF86MyComputer">
+    	<action name="Execute" command="pcmanfm-qt" />
+    </keybind>
+    <keybind key="XF86Calculator">
+    	<action name="Execute" command="qalculate-qt" />
+    </keybind>
+    <keybind key="XF86Music">
+    	<action name="Execute" command="strawberry" />
+    </keybind>
+    <keybind key="XF86WWW">
+      <action name="Execute" command = "helium-browser" />
     </keybind>
     <!-- SnapToRegion via W-Numpad -->
     <!--
@@ -542,6 +552,26 @@
         <action name="GoToDesktop" to="right" wrap="yes"/>
       </mousebind>
     </context>
+    <context name="Top">
+      <mousebind button="Left" action="DoubleClick">
+        <action name="ToggleMaximize" direction="vertical" />
+      </mousebind>
+    </context>
+    <context name="Bottom">
+      <mousebind button="Left" action="DoubleClick">
+        <action name="ToggleMaximize" direction="vertical" />
+      </mousebind>
+    </context>
+    <context name="Left">
+      <mousebind button="Left" action="DoubleClick">
+        <action name="ToggleMaximize" direction="horizontal" />
+      </mousebind>
+    </context>
+    <context name="Right">
+      <mousebind button="Left" action="DoubleClick">
+        <action name="ToggleMaximize" direction="horizontal" />
+      </mousebind>
+    </context>
   </mouse>
   <!--
     A touch configuration can be bound to a specific device. If device
@@ -613,12 +643,14 @@
 
     All values are [yes|no] except for:
       - pointerSpeed [-1.0 to 1.0]
-      - accelProfile [flat|adaptive]
+      - accelProfile [flat|adaptive|custom]
       - tapButtonMap [lrm|lmr]
       - clickMethod [none|buttonAreas|clickfinger]
+      - clickfingerButtonMap [lrm|lmr]
       - scrollMethod [twoFinger|edge|onbutton|none]
       - sendEventsMode [yes|no|disabledOnExternalMouse]
       - calibrationMatrix [six float values split by space]
+      - rotationAngle [0-359]
       - scrollFactor [float]
   -->
   <libinput>
