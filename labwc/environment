@@ -74,3 +74,4 @@ XCURSOR_THEME=catppuccin-macchiato-green-cursors
 
 XKB_DEFAULT_LAYOUT=us(altgr-intl)
 XKB_DEFAULT_OPTIONS=grp:ctrls_toggle
+DO_NOT_TRACK=1
