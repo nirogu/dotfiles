@@ -48,6 +48,8 @@ Everything goes in `$HOME/.config`, excepting:
 - **Office suite:** [LibreOffice](https://www.libreoffice.org)
 - **GTK settings:** [nwg-look](https://github.com/nwg-piotr/nwg-look)
 - **Emacs configuration:** [Spacemacs](https://www.spacemacs.org)
+- **Recommended kernel options (/etc/kernel/cmdline):** `nvme_load=YES nowatchdog rw root=/dev/mapper/root rd.luks.name=<SOME-UUID>=root rd.luks.options=tpm2-device=auto resume=UUID=<SOME-UUID> resume_offset=<SWAP-OFFSET> quiet loglevel=3 systemd.show_status=auto rd.udev.log_level=3 lsm=landlock,lockdown,yama,integrity,apparmor,bpf lockdown=none apparmor=1 security=apparmor
+`
 
 </details>
 
