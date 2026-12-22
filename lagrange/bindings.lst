@@ -1,0 +1,246 @@
+list fmt:2
+# This file is generated automatically. Keys are specified using SDL key names
+# or hexadecimal SDL keycodes, for example "ctrl+shift+k" or "ctrl+0x4000004a".
+
+# scroll.top
+1 home
+
+# scroll.bottom
+2 end
+
+# scroll.step arg:-1
+10 up
+
+# scroll.step arg:1
+11 down
+
+# scroll.page arg:-1
+22 shift+space
+
+# scroll.page arg:1
+23 space
+
+# scroll.page arg:-1 full:1
+24 pageup
+
+# scroll.page arg:1 full:1
+25 pagedown
+
+# navigate.back
+30 alt+left
+
+# navigate.forward
+31 alt+right
+
+# navigate.parent
+32 alt+up
+
+# navigate.root
+33 alt+shift+up
+
+# document.reload
+35 ctrl+r
+
+# navigate.focus
+36 ctrl+l
+
+# navigate.focus text:!
+37 shift+1
+
+# file.open
+38 ctrl+o
+
+# document.linkkeys arg:0
+41 left alt
+
+# document.linkkeys arg:1
+42 f
+
+# document.linkkeys arg:1 newtab:1
+45 shift+f
+
+# document.linkkeys arg:1 hover:1
+46 h
+
+# document.linkkeys more:1
+47 .
+
+# bookmark.add
+50 ctrl+d
+
+# bookmarks.addfolder
+51 shift+n
+
+# feeds.subscribe
+55 ctrl+shift+d
+
+# feeds.mode arg:0
+56 shift+u
+
+# feeds.mode arg:1
+57 u
+
+# focus.set id:find.input id2:filter.bookmark.input
+60 ctrl+f
+
+# document.viewformat
+65 ctrl+y
+
+# zoom.delta arg:10
+70 ctrl+=
+
+# zoom.delta arg:-10
+71 ctrl+-
+
+# zoom.set arg:100
+72 ctrl+0
+
+# window.fullscreen
+73 f11
+
+# tabs.new append:1
+76 ctrl+t
+
+# tabs.close
+77 ctrl+w
+
+# tabs.close toleft:1 toright:1
+78 ctrl+shift+w
+
+# tabs.new reopen:1
+79 ctrl+shift+t
+
+# tabs.prev
+80 ctrl+pageup
+
+# tabs.next
+81 ctrl+pagedown
+
+# tabs.move arg:-1
+84 ctrl+shift+pageup
+
+# tabs.move arg:1
+85 ctrl+shift+pagedown
+
+# tabs.swap newwindow:1
+86 ctrl+alt+t
+
+# splitmenu.open
+90 ctrl+j
+
+# keyroot.next
+91 ctrl+tab
+
+# ui.split arg:0
+92 1
+
+# ui.split swap:1
+93 x
+
+# ui.split arg:3 axis:0
+94 3
+
+# ui.split arg:1 axis:0
+95 d
+
+# ui.split arg:2 axis:0
+96 e
+
+# ui.split arg:3 axis:1
+97 2
+
+# ui.split arg:1 axis:1
+98 f
+
+# ui.split arg:2 axis:1
+99 r
+
+# prefs.hoverlink.toggle
+100 ctrl+/
+
+# document.save
+110 ctrl+s
+
+# document.savebook
+111 ctrl+shift+s
+
+# document.translate
+115 ctrl+shift+x
+
+# tool.run id:builtin.unwrap
+116 ctrl+alt+u
+
+# document.upload
+120 ctrl+u
+
+# document.upload copy:1
+121 ctrl+e
+
+# document.info
+125 ctrl+i
+
+# document.sitespec
+126 ctrl+shift+,
+
+# input.precedingline
+130 ctrl+shift+v
+
+# identmenu.open focus:1
+140 ctrl+shift+i
+
+# menubar.focus
+200 f10
+
+# contextkey
+205 /
+
+# sidebar.tab arg:0 toggle:1
+250 ctrl+1
+
+# sidebar.tab arg:1 toggle:1
+251 ctrl+2
+
+# sidebar.tab arg:2 toggle:1
+252 ctrl+3
+
+# sidebar.tab arg:3 toggle:1
+253 ctrl+4
+
+# sidebar.tab arg:4 toggle:1
+254 ctrl+5
+
+# sidebar.tab arg:5 toggle:1
+255 ctrl+6
+
+# sidebar.tab arg:6 toggle:1
+256 ctrl+7
+
+# sidebar.tab arg:7 toggle:1
+257 ctrl+8
+
+# sidebar.tab arg:8 toggle:1
+258 ctrl+9
+
+# document.reload
+1004 f5
+
+# focus.set id:find.input id2:filter.bookmark.input
+1005 ac search
+
+# navigate.home
+1006 ac home
+
+# navigate.back
+1007 ac back
+
+# navigate.forward
+1008 ac forward
+
+# document.stop
+1009 ac stop
+
+# document.reload
+1010 ac refresh
+
+# sidebar.mode arg:0 toggle:1
+1011 ac bookmarks
