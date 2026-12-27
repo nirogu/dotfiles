@@ -19,6 +19,7 @@
     },
     "lemminx": {
       "binary": {
+        "enable_auto_updates": false,
         "allow_binary_download": false
       },
       "enable_lsp_tasks": true
