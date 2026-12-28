@@ -1,0 +1,5 @@
+git:
+  autoFetch: false
+update:
+  method: never
+  days: 0
